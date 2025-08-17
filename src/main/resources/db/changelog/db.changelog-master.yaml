@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/changesets/create-roles.yaml
+  - include:
+      file: db/changelog/changesets/create-users.yaml
+  - include:
+      file: db/changelog/changesets/indexes.yaml

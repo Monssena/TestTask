@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: index-users-phone
+      author: dmitrii
+      changes:
+        - createIndex:
+            tableName: users
+            indexName: idx_users_phone
+            columns:
+              - column:
+                  name: phone_number
